@@ -1,0 +1,29 @@
+# Environment variables
+.env
+.env.local
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+
+# RAG database
+rag/chroma_db/
+
+# Credentials
+kubeconfig
+credentials.json
+*.pem
+*.key
+
+# Logs
+*.log
